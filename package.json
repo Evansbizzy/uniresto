@@ -1,0 +1,11 @@
+{
+  "name": "uniresto",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:frontend": "cd frontend && npm install && npm run build && cp -r dist ../backend/frontend",
+    "dev:backend": "cd backend && pip install -r requirements.txt && uvicorn main:app --reload --port 8000",
+    "start:backend": "cd backend && uvicorn main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev"
+  }
+}
